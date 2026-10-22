@@ -1,21 +1,17 @@
--- lua/plugins/floaterm.lua
+-- lua/plugins/toggleterm.lua
 return {
-  "nvzone/floaterm",
-  dependencies = "nvzone/volt",
-  cmd = "FloatermToggle",
+  "akinsho/toggleterm.nvim",
+  version = "*",
   keys = {
-    {
-      "<C-Space>",
-      "<cmd>FloatermToggle<cr>",
-      mode = { "n", "t" },        -- works from the terminal too, so the same key hides it
-      desc = "Toggle floating terminal",
-    },
+    { "<C-Space>", desc = "Toggle terminal" },
+    { "<leader>1", "<cmd>1ToggleTerm<cr>", desc = "Terminal 1" },
+    { "<leader>2", "<cmd>2ToggleTerm<cr>", desc = "Terminal 2" },
+    { "<leader>3", "<cmd>3ToggleTerm<cr>", desc = "Terminal 3" },
+    { "<leader>ts", "<cmd>TermSelect<cr>", desc = "Select terminal" },
   },
   opts = {
-    border = false,
-    size = { h = 60, w = 70 },
-    terminals = {
-      { name = "Terminal" },
-    },
+    direction = "float",
+    open_mapping = [[<C-Space>]],
+    float_opts = { border = "curved" },
   },
 }

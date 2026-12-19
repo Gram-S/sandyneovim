@@ -1,1 +1,1 @@
-Winner of the Neovim 
+Winner of the Neovim 2026 Configuration Cup  
